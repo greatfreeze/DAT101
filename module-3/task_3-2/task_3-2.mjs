@@ -46,8 +46,3 @@ printOut("--- Part 9 -----------------------------------------------------------
 printOut("Replace this with you answer!");
 printOut(newLine);
 
-/* Task 10*/
-printOut("--- Part 10 ---------------------------------------------------------------------------------------------");
-/* Put your code below here!*/
-printOut("Replace this with you answer!");
-printOut(newLine);
